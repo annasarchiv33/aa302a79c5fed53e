@@ -1,0 +1,319 @@
+[Script Info]
+Title: Default Aegisub file
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:10.12,0:00:14.21,Main,Coach,0,0,0,,48, 49, 50!
+Dialogue: 0,0:00:15.32,0:00:17.79,Main,Coach,0,0,0,,Done. Drink some water and take a break.
+Dialogue: 0,0:00:19.05,0:00:20.25,Main,Coach,0,0,0,,Don't push yourself too far.
+Dialogue: 0,0:00:28.17,0:00:29.84,Main,Gymbros,0,0,0,,Oof, it's a cute girl!
+Dialogue: 0,0:00:29.84,0:00:31.39,Main,Gymbros,0,0,0,,She looks so young!
+Dialogue: 0,0:00:31.69,0:00:33.43,Main,Gymbros,0,0,0,,Can she even move that thing?
+Dialogue: 0,0:00:42.94,0:00:46.53,Main,Loli,0,0,0,,I've had it with this \Nstupid, superficial world!
+Dialogue: 0,0:02:18.49,0:02:21.87,Flashback_Italics - Top,Queen,0,0,0,,Twenty-eight years have passed \Nsince the Downfall incident.
+Dialogue: 0,0:02:22.41,0:02:26.70,Flashback_Italics - Top,Queen,0,0,0,,In those twenty-eight years, though we've all \Nreceived protection from these so-called heroes,
+Dialogue: 0,0:02:26.70,0:02:29.66,Flashback_Italics - Top,Queen,0,0,0,,we've also been exposed \Nto the heroes' conflicts.
+Dialogue: 0,0:02:29.66,0:02:31.53,Flashback_Italics - Top,Queen,0,0,0,,We've even suffered disasters \Nbrought about by those conflicts.
+Dialogue: 0,0:02:31.53,0:02:33.70,Flashback_Italics - Top,Queen,0,0,0,,Only through correct guidance can \Nwe truly achieve better order.
+Dialogue: 0,0:02:33.70,0:02:36.12,Flashback_Italics - Top,Queen,0,0,0,,That is why I want to become X.
+Dialogue: 0,0:02:36.12,0:02:38.11,Flashback,Loli,0,0,0,,Mom... Mom!
+Dialogue: 0,0:02:38.78,0:02:40.30,Flashback,Loli,0,0,0,,I... I...!
+Dialogue: 0,0:02:41.29,0:02:43.73,Flashback,Loli,0,0,0,,I wanna be a hero when I grow up!
+Dialogue: 0,0:02:44.30,0:02:45.11,Flashback,Li Yan,0,0,0,,Oh?
+Dialogue: 0,0:02:47.75,0:02:50.03,Flashback,Li Yan,0,0,0,,Oh, my goodness!
+Dialogue: 0,0:02:51.01,0:02:53.07,Flashback,Li Yan,0,0,0,,You are just too cute!
+Dialogue: 0,0:02:53.93,0:02:56.63,Flashback,Li Yan,0,0,0,,Come here, Lily. Say it again, \Nthis time to the camera.
+Dialogue: 0,0:02:58.26,0:02:59.15,Flashback,Loli,0,0,0,,I-
+Dialogue: 0,0:03:00.71,0:03:03.32,Flashback,Loli,0,0,0,,I wanna be a hero when I grow up!
+Dialogue: 0,0:03:07.77,0:03:12.05,Main,Li Yan,0,0,0,,Hey, Lily. Come look at the video I took \Nof you when you were young. So cute!
+Dialogue: 0,0:03:15.13,0:03:19.04,Main,Loli,0,0,0,,Mom, I'm 16 already. Stop calling me "cute".
+Dialogue: 0,0:03:19.04,0:03:21.52,Main,Li Yan,0,0,0,,What! My daughter looks pretty!
+Dialogue: 0,0:03:21.52,0:03:24.69,Main,Li Yan,0,0,0,,Everyone loves you! As your mother, \NI should be your number one fan.
+Dialogue: 0,0:03:24.69,0:03:27.27,Italics - Top,Video,0,0,0,,Come here, Lily. Say it again, \Nthis time to the camera.
+Dialogue: 0,0:03:27.27,0:03:29.57,Italics - Top,Video,0,0,0,,I wanna be a hero when I grow up!
+Dialogue: 0,0:03:55.19,0:03:59.30,Main,Loli,0,0,0,,If I go out like this to help people, \NI won't be made fun of for my appearance!
+Dialogue: 0,0:03:59.85,0:04:04.02,Main,Loli,0,0,0,,I'm Hero Loli! Defender of justice! \NDestroyer of evil! Let's go!
+Dialogue: 0,0:04:04.97,0:04:05.69,Main,Tiger,0,0,0,,Ow!
+Dialogue: 0,0:04:07.63,0:04:09.66,Main,Loli,0,0,0,,That's your punishment \Nfor picking on Da Xiong!
+Dialogue: 0,0:04:09.66,0:04:11.04,Main,Kid A,0,0,0,,Tiger, you okay?
+Dialogue: 0,0:04:11.04,0:04:12.61,Main,Kid B,0,0,0,,What'd she shoot you with?
+Dialogue: 0,0:04:12.61,0:04:15.77,Main,Da Xiong,0,0,0,,Loli, where'd you get that weapon?
+Dialogue: 0,0:04:15.77,0:04:18.27,Main,Loli,0,0,0,,I found a lab in the basement at home.
+Dialogue: 0,0:04:18.27,0:04:20.45,Main,Loli,0,0,0,,I just modded some stuff I found!
+Dialogue: 0,0:04:22.97,0:04:26.72,Main,Tiger,0,0,0,,Hey, why won't this thing come off?
+Dialogue: 0,0:04:26.72,0:04:28.41,Main,Loli,0,0,0,,I call this the Kowtow Crossbow.
+Dialogue: 0,0:04:38.93,0:04:40.29,Main,Kid A,0,0,0,,Tiger, what are you doing?
+Dialogue: 0,0:04:40.29,0:04:41.68,Main,Tiger,0,0,0,,I don't even know!
+Dialogue: 0,0:04:41.68,0:04:44.43,Main,Tiger,0,0,0,,My head feels heavier and heavier!\NI can't raise my head!
+Dialogue: 0,0:04:43.50,0:04:45.41,Main,Loli,0,0,0,,Not only can you not remove it,
+Dialogue: 0,0:04:45.41,0:04:47.23,Main,Loli,0,0,0,,the end of the arrow also gets heavier!
+Dialogue: 0,0:04:47.23,0:04:49.36,Main,Loli,0,0,0,,That forces you to bow down and apologize!
+Dialogue: 0,0:04:49.36,0:04:52.09,Main,Tiger,0,0,0,,Now's the chance! Give it to me!
+Dialogue: 0,0:04:52.09,0:04:54.08,Main,Kid A,0,0,0,,Right now? A-Are you sure?
+Dialogue: 0,0:04:54.08,0:04:55.43,Main,Tiger,0,0,0,,I'm sure!
+Dialogue: 0,0:04:59.29,0:05:00.99,Main,Kid B,0,0,0,,You're finally gonna do it!
+Dialogue: 0,0:05:05.54,0:05:06.45,Main,Tiger,0,0,0,,Loli!
+Dialogue: 0,0:05:06.45,0:05:10.39,Main,Tiger,0,0,0,,I actually bully Da Xiong all the \Ntime just to get your attention.
+Dialogue: 0,0:05:10.39,0:05:12.33,Main,Tiger,0,0,0,,You're just too cute!
+Dialogue: 0,0:05:12.33,0:05:15.55,Main,Tiger,0,0,0,,I've been too shy to give you this letter.
+Dialogue: 0,0:05:15.55,0:05:17.30,Main,Tiger,0,0,0,,Now's finally my chance!
+Dialogue: 0,0:05:18.41,0:05:19.21,Main,Loli,0,0,0,,Huh?
+Dialogue: 0,0:05:22.33,0:05:25.92,Main,Da Xiong,0,0,0,,Loli, your invention is amazing.
+Dialogue: 0,0:05:25.92,0:05:28.60,Main,Da Xiong,0,0,0,,Even Tiger bowed down to you!
+Dialogue: 0,0:05:31.07,0:05:33.99,Main,Loli,0,0,0,,Can I really not be a hero \Njust because I'm cute?
+Dialogue: 0,0:05:33.99,0:05:37.42,Main,Da Xiong,0,0,0,,Huh? Well, now I know why \Nyou're dressed like that...
+Dialogue: 0,0:05:37.42,0:05:38.95,Main,Da Xiong,0,0,0,,I-I think...
+Dialogue: 0,0:05:39.72,0:05:43.12,Main,Loli,0,0,0,,Do appearances really matter \Nthat much to heroes?
+Dialogue: 0,0:05:43.12,0:05:46.16,Main,Da Xiong,0,0,0,,I, uh... I think...
+Dialogue: 0,0:05:46.16,0:05:47.60,Main,Loli,0,0,0,,What do you think?
+Dialogue: 0,0:05:51.83,0:05:54.59,Main,Da Xiong,0,0,0,,I think you really are cute!
+Dialogue: 0,0:05:54.59,0:05:56.61,Main,Da Xiong,0,0,0,,If you don't match \Npeople's idea of a hero,
+Dialogue: 0,0:05:56.61,0:05:58.43,Main,Da Xiong,0,0,0,,maybe it's just not \Nsomething you can force...
+Dialogue: 0,0:05:58.43,0:06:00.07,Main,Da Xiong,0,0,0,,Oh, yeah!
+Dialogue: 0,0:06:01.54,0:06:05.39,Main,Loli,0,0,0,,Da Xiong, not you, too...
+Dialogue: 0,0:06:06.53,0:06:08.56,Main,Loli,0,0,0,,No!
+Dialogue: 0,0:06:08.88,0:06:13.27,Main,Da Xiong,0,0,0,,The weather report said it'd rain \Ntoday, so I brought an extra...
+Dialogue: 0,0:06:14.08,0:06:15.30,Main,Da Xiong,0,0,0,,...umbrella.
+Dialogue: 0,0:06:18.54,0:06:21.28,Main,Loli,0,0,0,,Where's the justice in this?!
+Dialogue: 0,0:06:21.28,0:06:23.89,Main,Loli,0,0,0,,Being cute is a flaw?!
+Dialogue: 0,0:06:23.89,0:06:27.61,Main,Loli,0,0,0,,If I get pegged as some cute, \Nhelpless little girl because of my appearance,
+Dialogue: 0,0:06:27.61,0:06:30.63,Main,Loli,0,0,0,,then I'm just going to \Nbecome weaker and weaker!
+Dialogue: 0,0:06:30.63,0:06:35.45,Main,Loli,0,0,0,,How will I be able to chase my \Nown hero dream like Queen is doing?!
+Dialogue: 0,0:06:36.70,0:06:40.00,Main,Loli,0,0,0,,Maybe I'll just cut my hair \Nshort and be a little tomboy.
+Dialogue: 0,0:06:56.99,0:07:01.24,Main,Loli,0,0,0,,Why should I give in?! \NI like long hair! I like pink!
+Dialogue: 0,0:07:01.24,0:07:05.61,Main,Loli,0,0,0,,What's wrong with being short?! \NWhy do I have to change myself?!
+Dialogue: 0,0:07:05.61,0:07:08.08,Main,Loli,0,0,0,,I need to find a way to be pretty {\i1}and{\i0} strong!
+Dialogue: 0,0:07:08.08,0:07:11.33,Italics - Top,News,0,0,0,,FOMO has officially ended their \Npartnership with Hero DJ Shindig.
+Dialogue: 0,0:07:11.77,0:07:14.77,Italics - Top,News,0,0,0,,Hero DJ Shindig reached the top in the \Nranking tournaments fifteen years ago,
+Dialogue: 0,0:07:14.77,0:07:17.02,Italics - Top,News,0,0,0,,but his performance has stagnated since.
+Dialogue: 0,0:07:28.35,0:07:30.93,Main,Li Yan,0,0,0,,Lily, what are you doing, \Nheading down to the lab again?
+Dialogue: 0,0:07:42.21,0:07:43.32,Italics,Loli,0,0,0,,I'm going...
+Dialogue: 0,0:07:43.32,0:07:45.59,Italics,Loli,0,0,0,,to design a battle suit for myself!
+Dialogue: 0,0:07:58.01,0:08:00.53,Italics,Loli,0,0,0,,I'll create a whole new hero persona
+Dialogue: 0,0:08:08.28,0:08:10.72,Italics,Loli,0,0,0,,and shatter the negative \Nimage people have of me!
+Dialogue: 0,0:08:37.50,0:08:38.79,Main,Wang Nuonuo,0,0,0,,It's him again?
+Dialogue: 0,0:08:53.76,0:08:55.31,Main,Wang Nuonuo,0,0,0,,Th-There's a creep following me!
+Dialogue: 0,0:08:57.07,0:08:58.10,Main,Wang Nuonuo,0,0,0,,Creep!
+Dialogue: 0,0:08:58.85,0:09:02.06,Main,Loli,0,0,0,,Wait! I'm here to protect you. I'm a hero.
+Dialogue: 0,0:09:02.06,0:09:05.18,Main,Wang Nuonuo,0,0,0,,You're... a hero?
+Dialogue: 0,0:09:06.52,0:09:09.06,Main,Loli,0,0,0,,I'll explain later. Stay behind me.
+Dialogue: 0,0:10:08.28,0:10:11.55,Main,Wang Nuonuo,0,0,0,,Hello? I'm in the 54th District, \Nin Bagel Alley on Third Avenue.
+Dialogue: 0,0:10:11.55,0:10:14.76,Main,Wang Nuonuo,0,0,0,,We're being attacked by some \Nweird guy! We need a hero here!
+Dialogue: 0,0:10:45.50,0:10:47.88,Main,Loli,0,0,0,,Damn creep! Get lost!
+Dialogue: 0,0:10:55.71,0:10:57.51,Main,Wang Nuonuo,0,0,0,,What... happened to him?
+Dialogue: 0,0:10:58.18,0:11:01.35,Main,Loli,0,0,0,,No idea. I just hope he \Ndoesn't show up again.
+Dialogue: 0,0:11:01.35,0:11:03.95,Main,Wang Nuonuo,0,0,0,,Why am I always being \Nfollowed by weird people?
+Dialogue: 0,0:11:11.41,0:11:14.45,Main,Wang Nuonuo,0,0,0,,Are you all right? Looks like the transducer's been hit.
+Dialogue: 0,0:11:15.07,0:11:19.11,Main,Loli,0,0,0,,I'm okay. Thanks. That guy was really \Nstrong. Why was he following you?
+Dialogue: 0,0:11:19.11,0:11:21.04,Main,Loli,0,0,0,,Maybe you should get the HAC to investigate.
+Dialogue: 0,0:11:22.78,0:11:24.37,Main,Wang Nuonuo,0,0,0,,I should be the one thanking you.
+Dialogue: 0,0:11:24.37,0:11:28.06,Main,Wang Nuonuo,0,0,0,,I didn't expect to see such a cute \Ngirl underneath that hero suit.
+Dialogue: 0,0:11:31.04,0:11:32.36,Main,Loli,0,0,0,,I'll take my leave.
+Dialogue: 0,0:11:32.36,0:11:35.78,Main,Wang Nuonuo,0,0,0,,I'm sorry, I didn't mean \Nit like that. I was just...
+Dialogue: 0,0:11:53.49,0:11:56.89,Flashback_Italics,Wang Nuonuo,0,0,0,,I didn't expect to see such a cute \Ngirl underneath that hero suit.
+Dialogue: 0,0:11:54.64,0:11:56.89,Flashback_Italics - Top,Da Xiong,0,0,0,,I think you really are cute!
+Dialogue: 0,0:11:56.89,0:11:59.45,Flashback_Italics - Top,Da Xiong,0,0,0,,If you don't match \Npeople's idea of a hero,
+Dialogue: 0,0:11:59.45,0:12:01.75,Flashback_Italics - Top,Da Xiong,0,0,0,,maybe it's just not \Nsomething you can force...
+Dialogue: 0,0:11:56.89,0:11:58.67,Flashback_Italics,Gymbros,0,0,0,,Oof, it's a cute girl!
+Dialogue: 0,0:11:58.67,0:12:00.41,Flashback_Italics,Gymbros,0,0,0,,She looks so young!
+Dialogue: 0,0:12:00.41,0:12:01.75,Flashback_Italics,Gymbros,0,0,0,,Can she even move that thing?
+Dialogue: 0,0:12:07.12,0:12:08.13,Main,Loli,0,0,0,,What are you guys doing?!
+Dialogue: 0,0:12:09.25,0:12:11.59,Main,Li Yan,0,0,0,,It looks like she's inherited your genius.
+Dialogue: 0,0:12:11.59,0:12:14.25,Main,Li Yan,0,0,0,,She was doing all of this by herself.
+Dialogue: 0,0:12:14.25,0:12:16.01,Main,Luo Tong,0,0,0,,We were both too neglectful.
+Dialogue: 0,0:12:16.01,0:12:17.65,Main,Luo Tong,0,0,0,,We just kept treating her like a child.
+Dialogue: 0,0:12:17.65,0:12:18.36,Main,Loli,0,0,0,,Dad!
+Dialogue: 0,0:12:19.22,0:12:23.30,Main,Luo Tong,0,0,0,,I didn't think you'd create \Nall these messy inventions.
+Dialogue: 0,0:12:23.30,0:12:25.21,Main,Luo Tong,0,0,0,,I was too focused on my work.
+Dialogue: 0,0:12:25.21,0:12:28.23,Main,Luo Tong,0,0,0,,I didn't even notice what \Nmy own daughter was up to.
+Dialogue: 0,0:12:28.23,0:12:29.85,Main,Loli,0,0,0,,You've never watched over me!
+Dialogue: 0,0:12:29.85,0:12:31.94,Main,Loli,0,0,0,,Don't start interfering now!
+Dialogue: 0,0:12:31.94,0:12:34.95,Main,Luo Tong,0,0,0,,This has gone far enough.\NI won't let you take any more risks!
+Dialogue: 0,0:12:35.81,0:12:39.78,Main,Luo Tong,0,0,0,,These things I brought home \Nto do some research with...
+Dialogue: 0,0:12:39.78,0:12:42.92,Main,Luo Tong,0,0,0,,I never expected you\Nto do dangerous things with them.
+Dialogue: 0,0:12:42.92,0:12:45.61,Main,Luo Tong,0,0,0,,I've already cleared out the basement.
+Dialogue: 0,0:12:45.61,0:12:48.17,Main,Loli,0,0,0,,What right do you have to take \Naway the fruits of my labor?!
+Dialogue: 0,0:12:48.17,0:12:52.46,Main,Loli,0,0,0,,Not to mention, I just want to help people! \NWhat do you mean, dangerous?!
+Dialogue: 0,0:12:52.80,0:12:56.97,Main,Luo Tong,0,0,0,,Do you think all those weapons and equipment\N are just some make-believe toys?!
+Dialogue: 0,0:13:01.60,0:13:04.05,Main,Luo Tong,0,0,0,,Da Xiong! What are you looking at?!
+Dialogue: 0,0:13:04.05,0:13:05.05,Main,Luo Tong,0,0,0,,Put that away!
+Dialogue: 0,0:13:05.05,0:13:06.06,Main,Da Xiong,0,0,0,,Yes, Professor Luo.
+Dialogue: 0,0:13:06.43,0:13:08.49,Main,Loli,0,0,0,,Da Xiong, don't touch my stuff!
+Dialogue: 0,0:13:07.84,0:13:09.31,Main,Luo Tong,0,0,0,,Stop your insolence!
+Dialogue: 0,0:13:09.59,0:13:11.86,Main,Luo Tong,0,0,0,,If you're really interested \Nin your little toys,
+Dialogue: 0,0:13:11.86,0:13:14.39,Main,Luo Tong,0,0,0,,then come and work properly \Nat the Glimmer Lab.
+Dialogue: 0,0:13:18.59,0:13:20.98,Main,Luo Tong,0,0,0,,I'll put in a special application for you.
+Dialogue: 0,0:13:20.98,0:13:24.12,Main,Luo Tong,0,0,0,,I can take you and Da Xiong \Nthere for a tour next week.
+Dialogue: 0,0:13:25.23,0:13:28.33,Main,Luo Tong,0,0,0,,And I'll get all of your things \Nstored at the warehouse.
+Dialogue: 0,0:13:38.59,0:13:40.85,Main,Da Xiong,0,0,0,,Welcome to the Glimmer Lab!
+Dialogue: 0,0:13:40.85,0:13:43.54,Main,Da Xiong,0,0,0,,The Glimmer Lab has been \Nconducting scientific research
+Dialogue: 0,0:13:43.54,0:13:46.52,Main,Da Xiong,0,0,0,,and development in various fields \Nsince Year 16, with great results!
+Dialogue: 0,0:13:46.52,0:13:50.50,Main,Da Xiong,0,0,0,,The lab is divided into different areas \Naccording to confidentiality levels.
+Dialogue: 0,0:13:50.50,0:13:52.69,Main,Da Xiong,0,0,0,,Each project has a designated \Nperson in charge.
+Dialogue: 0,0:13:53.03,0:13:56.79,Main,Da Xiong,0,0,0,,This is where I work—\Nthe experimental warehouse.
+Dialogue: 0,0:13:55.12,0:13:56.25,Main - Top,Loli,0,0,0,,Wow!
+Dialogue: 0,0:13:56.79,0:13:58.86,Main,Da Xiong,0,0,0,,It's called a warehouse,
+Dialogue: 0,0:13:58.86,0:14:01.68,Main,Da Xiong,0,0,0,,but it's really a piece of land\Nripe for free study!
+Dialogue: 0,0:14:04.30,0:14:08.05,Main,Loli,0,0,0,,Are all of the things stored here \Nno longer worth researching?
+Dialogue: 0,0:14:08.62,0:14:10.13,Main,Da Xiong,0,0,0,,Not everything!
+Dialogue: 0,0:14:10.95,0:14:15.05,Main,Da Xiong,0,0,0,,For example, I know there's something \Nhere that you'll really like.
+Dialogue: 0,0:14:15.54,0:14:16.49,Main,Da Xiong,0,0,0,,This!
+Dialogue: 0,0:14:18.10,0:14:21.39,Main,Loli,0,0,0,,What... is this? Huh?
+Dialogue: 0,0:14:21.88,0:14:25.21,Main,Da Xiong,0,0,0,,I took a look at your \Nblueprints the other day.
+Dialogue: 0,0:14:25.21,0:14:26.14,Main,Loli,0,0,0,,Mhmm.
+Dialogue: 0,0:14:26.14,0:14:29.60,Main,Da Xiong,0,0,0,,So you want to create super armor?
+Dialogue: 0,0:14:29.60,0:14:31.94,Main,Loli,0,0,0,,Yeah! Yeah!
+Dialogue: 0,0:14:36.30,0:14:41.32,Main,Da Xiong,0,0,0,,Well, this was just completed \Nin secret not too long ago.
+Dialogue: 0,0:14:41.72,0:14:44.75,Main,Da Xiong,0,0,0,,It will surely become...
+Dialogue: 0,0:14:44.75,0:14:47.12,Main,Da Xiong,0,0,0,,the godly mecha armor of your ideals!
+Dialogue: 0,0:14:55.64,0:14:59.21,Main,Da Xiong,0,0,0,,What's with that disgusted look?!
+Dialogue: 0,0:15:04.03,0:15:07.89,Main,Loli,0,0,0,,Um, no! I think... it's all right!
+Dialogue: 0,0:15:08.35,0:15:12.60,Main,Da Xiong,0,0,0,,Loli... Never thought you'd be one\Nto lie to save another's feelings.
+Dialogue: 0,0:15:12.60,0:15:15.60,Main,Loli,0,0,0,,To each their own, right?
+Dialogue: 0,0:15:15.60,0:15:17.45,Main,Da Xiong,0,0,0,,Mechanical armor is supposed \Nto look like this!
+Dialogue: 0,0:15:17.45,0:15:20.78,Main,Wang Nuonuo,0,0,0,,Da Xiong, you've brought someone new \Nto look at your masterpieces again?
+Dialogue: 0,0:15:20.78,0:15:23.38,Main,Da Xiong,0,0,0,,Wang Nuonuo! Stop it with your sarcasm!
+Dialogue: 0,0:15:23.38,0:15:27.83,Main,Da Xiong,0,0,0,,I know it's been put into storage, but I \Nbelieve that gold will glitter forever!
+Dialogue: 0,0:15:27.83,0:15:30.25,Main,Wang Nuonuo,0,0,0,,Well, it wasn't just the \Nold-fashioned design.
+Dialogue: 0,0:15:30.25,0:15:33.61,Main,Wang Nuonuo,0,0,0,,Your MCU and IMU didn't pass, either.
+Dialogue: 0,0:15:33.61,0:15:37.84,Main,Wang Nuonuo,0,0,0,,So, for now, it's only useful for guarding the\Nwarehouse and scare off a few people.
+Dialogue: 0,0:15:37.84,0:15:40.67,Main,Da Xiong,0,0,0,,Isn't that why I brought someone to help?
+Dialogue: 0,0:15:40.67,0:15:41.38,Main,Loli,0,0,0,,You're...!
+Dialogue: 0,0:15:42.65,0:15:46.45,Main,Wang Nuonuo,0,0,0,,So the genius inventor \NDa Xiong was talking about was you?
+Dialogue: 0,0:15:46.45,0:15:50.07,Main,Wang Nuonuo,0,0,0,,That armor you were wearing that night... \Ndid you design and build it yourself?
+Dialogue: 0,0:15:50.07,0:15:54.06,Main,Loli,0,0,0,,No wonder you could tell right away that \Nthe transducer was busted. You work here!
+Dialogue: 0,0:15:54.06,0:15:58.09,Main,Wang Nuonuo,0,0,0,,Yup! Professor Luo had me transferred here \Nto help Da Xiong manage the warehouse.
+Dialogue: 0,0:15:58.09,0:16:00.79,Main,Loli,0,0,0,,This is great! \NNow I've really got good helping hands!
+Dialogue: 0,0:16:00.79,0:16:01.99,Main,Da Xiong,0,0,0,,This is great!
+Dialogue: 0,0:16:03.13,0:16:06.12,Main,Da Xiong,0,0,0,,Now you two can help me build my \Nultimate iron-blooded warrior!
+Dialogue: 0,0:16:06.41,0:16:08.99,Main,Loli/Nuonuo,0,0,0,,Don't get ahead of yourself.
+Dialogue: 0,0:16:12.49,0:16:15.18,Main,Wang Nuonuo,0,0,0,,What kind of metal is this?
+Dialogue: 0,0:16:15.18,0:16:18.99,Main,Wang Nuonuo,0,0,0,,It's highly malleable,\Nbut it's got such a hard texture.
+Dialogue: 0,0:16:20.43,0:16:24.48,Main,Loli,0,0,0,,I found it in my dad's lab. \NIt looked like junk.
+Dialogue: 0,0:16:26.88,0:16:28.01,Main,Wang Nuonuo,0,0,0,,All thanks to them,
+Dialogue: 0,0:16:28.01,0:16:31.43,Main,Wang Nuonuo,0,0,0,,the redesign is going a lot \Nfaster than expected.
+Dialogue: 0,0:16:31.43,0:16:33.31,Main,Wang Nuonuo,0,0,0,,The transducer's output is fixed, too.
+Dialogue: 0,0:16:34.03,0:16:35.68,Main,Loli,0,0,0,,Thank you for the new design.
+Dialogue: 0,0:16:35.68,0:16:38.83,Main,Loli,0,0,0,,You've shown me that power and \Nbeauty really can coexist.
+Dialogue: 0,0:16:40.00,0:16:42.53,Main,Wang Nuonuo,0,0,0,,You can think of it as \Nrepaying you for saving me.
+Dialogue: 0,0:16:44.48,0:16:48.87,Main,Loli,0,0,0,,So... if you're this talented, \Nwhy are you working in a warehouse?
+Dialogue: 0,0:16:50.85,0:16:55.48,Main,Wang Nuonuo,0,0,0,,Actually, my first job after graduation \Nwas at the lab reception desk.
+Dialogue: 0,0:16:55.48,0:16:56.14,Main,Loli,0,0,0,,Huh?
+Dialogue: 0,0:16:58.57,0:17:02.57,Main,Wang Nuonuo,0,0,0,,Sometimes, people's first impression \Nof you trumps your resume,
+Dialogue: 0,0:17:02.57,0:17:04.39,Main,Wang Nuonuo,0,0,0,,and it affects your interview, too.
+Dialogue: 0,0:17:04.39,0:17:05.61,Flashback,Wang Nuonuo,0,0,0,,My name's Wang Nuonuo.
+Dialogue: 0,0:17:05.61,0:17:08.47,Flashback,Wang Nuonuo,0,0,0,,I majored in electronics and\Nmy minor is in industrial design.
+Dialogue: 0,0:17:08.47,0:17:11.88,Flashback,Wang Nuonuo,0,0,0,,My goal is to create \Ntechnologies that'll span generations.
+Dialogue: 0,0:17:11.88,0:17:13.60,Flashback,Wang Nuonuo,0,0,0,,Technologies that will bring a better future.
+Dialogue: 0,0:17:13.60,0:17:15.44,Flashback,Interviewer A,0,0,0,,What a beautiful young lady.
+Dialogue: 0,0:17:15.44,0:17:16.97,Flashback,Interviewer A,0,0,0,,You don't look like an electronics major.
+Dialogue: 0,0:17:16.97,0:17:20.20,Flashback,Interviewer B,0,0,0,,Oh, that's right. \NIsn't the admin hiring a receptionist?
+Dialogue: 0,0:17:20.20,0:17:22.03,Flashback,Interviewer B,0,0,0,,Why don't we let her try that?
+Dialogue: 0,0:17:22.03,0:17:22.79,Flashback,Interviewer A,0,0,0,,Yes.
+Dialogue: 0,0:17:23.76,0:17:27.83,Flashback,Interviewer A,0,0,0,,We'll have you start with a basic position\Nso you can acclimate to the environment.
+Dialogue: 0,0:17:28.41,0:17:32.96,Flashback,Interviewer A,0,0,0,,Reception is our guests' first \Ninteraction with the Glimmer Lab.
+Dialogue: 0,0:17:32.96,0:17:36.17,Flashback,Interviewer A,0,0,0,,You'll be greeting guests \Nwith utmost hospitality.
+Dialogue: 0,0:17:36.17,0:17:37.92,Flashback,Interviewer A,0,0,0,,This is no simple task.
+Dialogue: 0,0:17:39.17,0:17:42.79,Main,Wang Nuonuo,0,0,0,,Encountering something like that at a \Nscientific lab boasting research and study
+Dialogue: 0,0:17:42.79,0:17:44.24,Main,Wang Nuonuo,0,0,0,,is peak irony.
+Dialogue: 0,0:17:46.54,0:17:48.84,Main,Wang Nuonuo,0,0,0,,Luckily for me, though, I met Professor Luo.
+Dialogue: 0,0:17:49.36,0:17:50.01,Main,Loli,0,0,0,,My dad?
+Dialogue: 0,0:17:50.01,0:17:52.93,Main,Wang Nuonuo,0,0,0,,Yup. If not for your dad that day,
+Dialogue: 0,0:17:52.93,0:17:57.19,Main,Wang Nuonuo,0,0,0,,I might still be the person greeting you with a wide smile at the front.
+Dialogue: 0,0:17:59.80,0:18:03.68,Flashback,Wang Nuonuo,0,0,0,,Greetings. All guests at the laboratory \Nare required to have an appointment.
+Dialogue: 0,0:18:03.68,0:18:05.63,Flashback,Wang Nuonuo,0,0,0,,May I ask with whom you might be in contact?
+Dialogue: 0,0:18:06.35,0:18:08.36,Flashback,Luo Tong,0,0,0,,What the hell is HR doing?
+Dialogue: 0,0:18:08.36,0:18:11.89,Flashback,Luo Tong,0,0,0,,An elite graduate with electronics and \Nindustrial design under your belt,
+Dialogue: 0,0:18:11.89,0:18:14.09,Flashback,Luo Tong,0,0,0,,and they've put you at the reception desk?
+Dialogue: 0,0:18:14.09,0:18:15.16,Flashback,Luo Tong,0,0,0,,This is your resume, right?
+Dialogue: 0,0:18:15.87,0:18:18.42,Flashback,Wang Nuonuo,0,0,0,,Hello, Professor Luo! \NYes, this is my resume.
+Dialogue: 0,0:18:19.75,0:18:22.09,Flashback,Luo Tong,0,0,0,,Are you interested in working with me?
+Dialogue: 0,0:18:22.09,0:18:24.09,Flashback,Wang Nuonuo,0,0,0,,Really? That'd be amazing!
+Dialogue: 0,0:18:24.09,0:18:25.99,Flashback,Wang Nuonuo,0,0,0,,Thank you so much for this opportunity!
+Dialogue: 0,0:18:26.84,0:18:28.91,Main,Loli,0,0,0,,So he's keen on caring for others,
+Dialogue: 0,0:18:28.91,0:18:32.14,Main,Loli,0,0,0,,but I doubt he'd notice if his own \Ndaughter were to take apart his house.
+Dialogue: 0,0:18:32.14,0:18:34.26,Main,Wang Nuonuo,0,0,0,,No way. Professor Luo's such a nice person.
+Dialogue: 0,0:18:34.26,0:18:37.28,Main,Loli,0,0,0,,Forget it. I don't even know how \Nmany times I see him in a year.
+Dialogue: 0,0:18:37.28,0:18:39.59,Main,Loli,0,0,0,,You? How's your relationship with your father?
+Dialogue: 0,0:18:42.81,0:18:45.05,Main,Wang Nuonuo,0,0,0,,He passed away when I was three.
+Dialogue: 0,0:18:47.13,0:18:49.73,Main,Loli,0,0,0,,I'm sorry. I didn't know.
+Dialogue: 0,0:18:49.73,0:18:53.07,Main,Wang Nuonuo,0,0,0,,It's all right. That's why, even though you \Ntwo don't see each other all that often,
+Dialogue: 0,0:18:53.07,0:18:54.62,Main,Wang Nuonuo,0,0,0,,it's still something I envy.
+Dialogue: 0,0:18:55.40,0:18:58.02,Main,Wang Nuonuo,0,0,0,,Okay, enough chatting. \NHydrate and let's be on our way!
+Dialogue: 0,0:18:58.02,0:18:59.91,Main,Wang Nuonuo,0,0,0,,We'll be close to completion tomorrow.
+Dialogue: 0,0:19:03.49,0:19:06.30,Main,Loli,0,0,0,,Nuonuo, do you think you could...
+Dialogue: 0,0:19:06.30,0:19:07.34,Main,Loli,0,0,0,,take me out for a drink?
+Dialogue: 0,0:19:10.05,0:19:10.69,Main,Loli,0,0,0,,Cheers!
+Dialogue: 0,0:19:10.69,0:19:11.30,Main,Nuonuo,0,0,0,,Cheers!
+Dialogue: 0,0:19:16.06,0:19:18.15,Main,Wang Nuonuo,0,0,0,,I haven't had a beer in so long.
+Dialogue: 0,0:19:18.15,0:19:19.91,Main,Loli,0,0,0,,I asked you to take me out for a drink.
+Dialogue: 0,0:19:19.91,0:19:21.83,Main,Loli,0,0,0,,Why'd you order a cola for me?
+Dialogue: 0,0:19:21.83,0:19:24.40,Main,Wang Nuonuo,0,0,0,,Nuh-uh! You're not of age yet!
+Dialogue: 0,0:19:24.70,0:19:29.89,Main,Loli,0,0,0,,Hmph. I just wanted to \Nexperience work life.
+Dialogue: 0,0:19:29.89,0:19:31.76,Main,Wang Nuonuo,0,0,0,,You can experience it \Nvicariously through me.
+Dialogue: 0,0:19:31.76,0:19:34.72,Main,Wang Nuonuo,0,0,0,,I'm warning you, though. \NI really can't hold my liquor.
+Dialogue: 0,0:19:34.72,0:19:36.28,Main,Wang Nuonuo,0,0,0,,I'm scary when I'm drunk.
+Dialogue: 0,0:19:36.28,0:19:40.37,Main,Loli,0,0,0,,Wait! Let's take a photo \Nbefore you get drunk, then.
+Dialogue: 0,0:19:40.97,0:19:42.88,Main,Wang Nuonuo,0,0,0,,All right. Glasses up!
+Dialogue: 0,0:19:53.26,0:19:55.85,Main,Wang Nuonuo,0,0,0,,Hey, there seems to be someone \Noutside watching us!
+Dialogue: 0,0:19:55.85,0:19:58.73,Main,Loli,0,0,0,,Where? It isn't the same \Ncreep from last time, is it?
+Dialogue: 0,0:20:02.76,0:20:03.98,Main,Wang Nuonuo,0,0,0,,Loli, where are you going?
+Dialogue: 0,0:20:03.98,0:20:05.19,Main,Loli,0,0,0,,He's gone too far!
+Dialogue: 0,0:20:05.85,0:20:07.65,Main,Loli,0,0,0,,The more weak and passive we are,
+Dialogue: 0,0:20:07.65,0:20:10.01,Main,Loli,0,0,0,,the more these creeps are going \Nto keep pushing our boundaries!
+Dialogue: 0,0:20:10.01,0:20:11.80,Main,Wang Nuonuo,0,0,0,,You're drawing...
+Dialogue: 0,0:20:11.80,0:20:14.66,Main,Loli,0,0,0,,Just like last time, \Nwe're going to fight back!
+Dialogue: 0,0:20:14.66,0:20:17.07,Main,Loli,0,0,0,,Show him who's boss and scare him off!
+Dialogue: 0,0:20:20.37,0:20:22.75,Main,Loli,0,0,0,,Come on! Let's declare war on him together!
+Dialogue: 0,0:20:28.45,0:20:32.01,Main,Loli,0,0,0,,Yell it with me! Damn creep, get lost!
+Dialogue: 0,0:20:32.01,0:20:34.28,Main,Wang Nuonuo,0,0,0,,D-Damn creep, get lost...
+Dialogue: 0,0:20:34.28,0:20:36.34,Main,Wang Nuonuo,0,0,0,,Damn creep, get lost!
+Dialogue: 0,0:20:36.34,0:20:39.32,Main,Loli/Nuonuo,0,0,0,,Damn creep, get lost!
+Dialogue: 0,0:20:47.04,0:20:49.53,Main,Wang Nuonuo,0,0,0,,Damn creep, get lost!
+Dialogue: 0,0:20:49.53,0:20:52.07,Main,Loli,0,0,0,,If you keep yelling, \Nsecurity's gonna think {\i1}you're{\i0} the creep.
+Dialogue: 0,0:20:53.16,0:20:54.58,Main,Security A,0,0,0,,Isn't that Wang Nuonuo?
+Dialogue: 0,0:20:54.58,0:20:55.75,Main,Security A,0,0,0,,What's up with her?
+Dialogue: 0,0:20:55.75,0:20:57.75,Main,Wang Nuonuo,0,0,0,,This is your resume, right?
+Dialogue: 0,0:20:57.75,0:20:59.46,Main,Wang Nuonuo,0,0,0,,What the hell is HR doing?!
+Dialogue: 0,0:20:59.46,0:21:02.65,Main,Wang Nuonuo,0,0,0,,An elite graduate with electronics and \Nindustrial design under your belt,
+Dialogue: 0,0:21:02.65,0:21:04.87,Main,Wang Nuonuo,0,0,0,,and they've put you at the reception desk?
+Dialogue: 0,0:21:06.34,0:21:10.29,Main,Loli,0,0,0,,Okay, okay! Now I know how \Nscary you are when drunk.
+Dialogue: 0,0:21:08.63,0:21:11.84,Main - Top,Security B,0,0,0,,Wait, you're an elite graduate?
+Dialogue: 0,0:21:12.35,0:21:15.97,Main,Wang Nuonuo,0,0,0,,Let's go and a our goal!
+Dialogue: 0,0:21:13.92,0:21:16.52,Main,Loli,0,0,0,,Hey, we're back at the lab\Nso you can rest up!
+Dialogue: 0,0:21:16.52,0:21:17.92,Main,Loli,0,0,0,,We're not here for you to keep—
+Dialogue: 0,0:21:17.03,0:21:17.92,Main,Wang Nuonuo,0,0,0,,Loli!
+Dialogue: 0,0:21:22.25,0:21:24.30,Main,Wang Nuonuo,0,0,0,,You must become a hero.
+Dialogue: 0,0:21:24.30,0:21:26.87,Main,Wang Nuonuo,0,0,0,,You're going to declare war on all those \Nwho have negative impressions of us.
+Dialogue: 0,0:21:26.87,0:21:28.19,Main,Wang Nuonuo,0,0,0,,Show them what we're made of!
+Dialogue: 0,0:21:30.27,0:21:31.73,Main,Loli,0,0,0,,Yes. Of course!
+Dialogue: 0,0:21:34.29,0:21:36.78,Main,Wang Nuonuo,0,0,0,,Who's this? It's the middle of the night!
+Dialogue: 0,0:21:36.78,0:21:39.46,Main,Wang Nuonuo,0,0,0,,Hello? Speak up! Who's this?
+Dialogue: 0,0:21:46.46,0:21:49.19,Main,Security A,0,0,0,,Huh? What, another drunk guy?
+Dialogue: 0,0:21:49.19,0:21:50.71,Main,Security A,0,0,0,,Hey, who're you?
+Dialogue: 0,0:21:51.52,0:21:58.19,Main,DJ Shindig,0,0,0,,Looks like no one remembers me anymore. \NLet us reminisce in joy, then!
+Dialogue: 0,0:21:58.19,0:22:01.33,Main,Security A,0,0,0,,Stop right there! \NWhat're you going on about...
+Dialogue: 0,0:22:03.60,0:22:09.65,Main,DJ Shindig,0,0,0,,Ladies and gentlemen! Let the party... begin!
+
+ 
